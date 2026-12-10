@@ -1,1 +1,4 @@
-User-agent: *\nAllow: /\nSitemap: https://serene-monstera-6aa133.netlify.app/sitemap.xml\n
+User-agent: *
+Allow: /
+
+Sitemap: https://dailywise-website.netlify.app/sitemap.xml

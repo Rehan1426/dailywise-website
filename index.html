@@ -1,1 +1,70 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Free everyday calculators for percentage, GST, EMI, age, discounts and length conversion."><title>DailyWise — Everyday Tools, Made Simple</title><link rel="stylesheet" href="style.css"></head><body><header><a href="index.html"><b>Daily<span>Wise</span></b><small>EVERYDAY TOOLS, MADE SIMPLE</small></a><nav><a href="index.html">Tools</a><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="contact.html">Contact</a></nav></header><main><section class="hero"><p class="tag">SIMPLE · FREE · USEFUL</p><h1>Everyday answers,<br><em>made simple.</em></h1><p>Quick calculators for the little decisions that add up every day. No sign-up needed.</p><input id="search" placeholder="Find a calculator…" aria-label="Find a calculator"></section><div class="ad">ADVERTISEMENT <small>Ad space reserved for a future advertising partner.</small></div><h2>Choose a tool</h2><section class="grid" id="tools"><article data-name="percentage"><h3>％ Percentage</h3><p>Find a percentage of a number.</p><label>Percent <input id="pa" type="number" placeholder="20"></label><label>Of <input id="pb" type="number" placeholder="150"></label><button onclick="calc('pct')">Calculate</button><output id="po">Result appears here</output></article><article data-name="gst tax"><h3>₹ GST calculator</h3><p>Estimate GST and total price.</p><label>Amount ₹ <input id="ga" type="number" placeholder="1000"></label><label>Rate <select id="gr"><option>5</option><option>12</option><option selected>18</option><option>28</option></select></label><button onclick="calc('gst')">Calculate</button><output id="go">Enter an amount</output></article><article data-name="emi loan"><h3>▤ EMI calculator</h3><p>Estimate monthly loan payments.</p><label>Loan ₹ <input id="ep" type="number" placeholder="500000"></label><label>Annual interest % <input id="er" type="number" placeholder="9"></label><label>Months <input id="en" type="number" placeholder="60"></label><button onclick="calc('emi')">Calculate</button><output id="eo">Enter loan details</output></article><article data-name="age birthday"><h3>◷ Age calculator</h3><p>Calculate age in years, months and days.</p><label>Date of birth <input id="ad" type="date"></label><button onclick="calc('age')">Calculate age</button><output id="ao">Choose date of birth</output></article><article data-name="discount sale"><h3>％ Discount calculator</h3><p>See savings and final price.</p><label>Original price ₹ <input id="dp" type="number" placeholder="2000"></label><label>Discount % <input id="dr" type="number" placeholder="15"></label><button onclick="calc('disc')">Calculate</button><output id="do">Enter price and discount</output></article><article data-name="length unit converter"><h3>↔ Length converter</h3><p>Convert common length units.</p><label>Value <input id="lv" type="number" placeholder="1"></label><label>From <select id="lf"><option>meter</option><option>kilometer</option><option>centimeter</option><option>foot</option><option>inch</option></select></label><label>To <select id="lt"><option>foot</option><option>meter</option><option>kilometer</option><option>centimeter</option><option>inch</option></select></label><button onclick="calc('len')">Convert</button><output id="lo">Choose units</output></article></section><div class="ad">ADVERTISEMENT <small>Ad space reserved for a future advertising partner.</small></div><p class="note">DailyWise tools are provided for general information. Check important financial or tax decisions with a qualified professional.</p></main><footer>© <span id="year"></span> DailyWise · <a href="about.html">About</a> · <a href="privacy.html">Privacy</a> · <a href="contact.html">Contact</a></footer><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DailyWise — Free GST, EMI, Percentage &amp; Everyday Calculators</title>
+<meta name="description" content="Free, simple calculators that run in your browser: percentage, GST, loan EMI, age, discount and length conversion. No sign-up, nothing stored.">
+<link rel="canonical" href="https://dailywise-website.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DailyWise">
+<meta property="og:title" content="DailyWise — Everyday tools, made simple">
+<meta property="og:description" content="Free browser-based calculators for percentage, GST, EMI, age, discounts and length conversion.">
+<meta property="og:url" content="https://dailywise-website.netlify.app/">
+<meta name="theme-color" content="#6c5ce7">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a href="index.html" aria-label="DailyWise home"><b>Daily<span>Wise</span></b><small>EVERYDAY TOOLS, MADE SIMPLE</small></a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav id="site-nav" aria-label="Main"><a href="index.html">Tools</a><a href="guide.html">How-to guide</a><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="contact.html">Contact</a></nav>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+<p class="tag">SIMPLE · FREE · USEFUL</p>
+<h1 id="hero-title">Everyday answers,<br><em>made simple.</em></h1>
+<p>Quick calculators for the little decisions that add up every day. No sign-up needed, and your numbers never leave your device.</p>
+<input id="search" type="search" placeholder="Find a calculator…" aria-label="Find a calculator">
+</section>
+
+<h2>Choose a tool</h2>
+<p id="noresults" class="empty" role="status" hidden>No calculator matches that search. Try “loan”, “tax”, “sale” or “unit”.</p>
+<section class="grid" id="tools" aria-label="Calculators">
+<article data-name="percentage percent" id="tool-percentage"><h3>％ Percentage</h3><p>Find a percentage of a number.</p><label>Percent <input id="pa" type="number" inputmode="decimal" placeholder="20"></label><label>Of <input id="pb" type="number" inputmode="decimal" placeholder="150"></label><button type="button" onclick="calc('pct')">Calculate</button><output id="po" aria-live="polite">Result appears here</output><a class="card-link" href="guide.html#percentage">How this works →</a></article>
+<article data-name="gst tax" id="tool-gst"><h3>₹ GST calculator</h3><p>Estimate GST and total price.</p><label>Amount ₹ <input id="ga" type="number" inputmode="decimal" placeholder="1000"></label><label>Rate % <select id="gr"><option>5</option><option>12</option><option selected>18</option><option>28</option></select></label><button type="button" onclick="calc('gst')">Calculate</button><output id="go" aria-live="polite">Enter an amount</output><a class="card-link" href="guide.html#gst">How this works →</a></article>
+<article data-name="emi loan interest" id="tool-emi"><h3>▤ EMI calculator</h3><p>Estimate monthly loan payments.</p><label>Loan ₹ <input id="ep" type="number" inputmode="decimal" placeholder="500000"></label><label>Annual interest % <input id="er" type="number" inputmode="decimal" placeholder="9"></label><label>Months <input id="en" type="number" inputmode="numeric" placeholder="60"></label><button type="button" onclick="calc('emi')">Calculate</button><output id="eo" aria-live="polite">Enter loan details</output><a class="card-link" href="guide.html#emi">How this works →</a></article>
+<article data-name="age birthday date" id="tool-age"><h3>◷ Age calculator</h3><p>Calculate age in years, months and days.</p><label>Date of birth <input id="ad" type="date"></label><button type="button" onclick="calc('age')">Calculate age</button><output id="ao" aria-live="polite">Choose date of birth</output><a class="card-link" href="guide.html#age">How this works →</a></article>
+<article data-name="discount sale offer price" id="tool-discount"><h3>％ Discount calculator</h3><p>See savings and final price.</p><label>Original price ₹ <input id="dp" type="number" inputmode="decimal" placeholder="2000"></label><label>Discount % <input id="dr" type="number" inputmode="decimal" placeholder="15"></label><button type="button" onclick="calc('disc')">Calculate</button><output id="do" aria-live="polite">Enter price and discount</output><a class="card-link" href="guide.html#discount">How this works →</a></article>
+<article data-name="length unit converter meter feet inch" id="tool-length"><h3>↔ Length converter</h3><p>Convert common length units.</p><label>Value <input id="lv" type="number" inputmode="decimal" placeholder="1"></label><label>From <select id="lf"><option>meter</option><option>kilometer</option><option>centimeter</option><option>foot</option><option>inch</option></select></label><label>To <select id="lt"><option>foot</option><option>meter</option><option>kilometer</option><option>centimeter</option><option>inch</option></select></label><button type="button" onclick="calc('len')">Convert</button><output id="lo" aria-live="polite">Choose units</output><a class="card-link" href="guide.html#length">How this works →</a></article>
+</section>
+
+<section class="help" aria-labelledby="how-title">
+<h2 id="how-title">How to use DailyWise</h2>
+<ol class="steps">
+<li><b>1. Pick a tool</b>Scroll to the calculator you need, or type a word like “loan” or “sale” in the search box to filter the list.</li>
+<li><b>2. Enter your numbers</b>Fill in each field. The grey example values are only hints. Type your own values, then press the button or hit Enter.</li>
+<li><b>3. Read the result</b>The result appears in the purple box below the button. Change any value and calculate again to compare options.</li>
+</ol>
+<p>Each calculator uses a standard formula, explained step by step in the <a href="guide.html">how-to guide</a>, with worked examples and the assumptions behind each result.</p>
+</section>
+
+<section class="help" aria-labelledby="faq-title">
+<h2 id="faq-title">Common questions</h2>
+<details><summary>Are my numbers saved or sent anywhere?</summary><p>No. Every calculation happens in your browser using JavaScript on this page. DailyWise doesn’t send, save or log the values you type, and they disappear when you reload or close the page. See the <a href="privacy.html">privacy policy</a> for details.</p></details>
+<details><summary>Why might my bank’s EMI differ from this result?</summary><p>Lenders may add processing fees or insurance, round differently, use a different day count, or change a floating rate during the loan. The EMI calculator shows a standard estimate for a fixed rate. Treat it as a planning figure and confirm the exact amount with your lender.</p></details>
+<details><summary>Does the GST calculator know the correct rate for my product?</summary><p>No. You choose the rate yourself. GST rates depend on the product or service and are revised by the government from time to time, so the rates in the list may not include the one that applies to you. Check the current rate from an official source or a tax professional.</p></details>
+<details><summary>Do results round off?</summary><p>Yes. Money and percentage results are shown with up to 2 decimal places and Indian digit grouping (for example 5,00,000). Length conversions show up to 6 decimal places. The calculation itself uses full precision before rounding.</p></details>
+<details><summary>Can I suggest a new calculator or report a mistake?</summary><p>Yes. Please use the <a href="contact.html">contact page</a>. If you’ve found a wrong result, include the values you entered and the result you expected.</p></details>
+</section>
+
+<p class="note">DailyWise tools are provided for general information and estimates only. They are not financial, tax or legal advice. Check important financial or tax decisions with a qualified professional.</p>
+</main>
+<footer>© <span class="year">2026</span> DailyWise · <a href="guide.html">How-to guide</a> · <a href="about.html">About</a> · <a href="privacy.html">Privacy</a> · <a href="contact.html">Contact</a></footer>
+<script src="nav.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

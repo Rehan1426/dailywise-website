@@ -1,1 +1,3 @@
-DAILYW ISE WEBSITE UPDATE\nUpload the files inside this ZIP to your existing Netlify site using Add new deploy / Deploy manually. The live site stays unchanged until the new production deploy is published. No ad network is connected; ad areas are placeholders only. Review the site and policy before applying to an ad network.
+DAILYWISE WEBSITE
+Plain static HTML site deployed on Netlify from the GitHub repository (main branch).
+No ad network or analytics is connected. Update privacy.html before enabling any advertising or analytics.

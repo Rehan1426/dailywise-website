@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculator Guide: How DailyWise Tools Work — DailyWise</title>
+<meta name="description" content="Step-by-step help for the DailyWise percentage, GST, EMI, age, discount and length calculators, with formulas, worked examples and limitations.">
+<link rel="canonical" href="https://dailywise-website.netlify.app/guide.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DailyWise">
+<meta property="og:title" content="Calculator Guide: How DailyWise Tools Work — DailyWise">
+<meta property="og:description" content="Step-by-step help for the DailyWise percentage, GST, EMI, age, discount and length calculators, with formulas, worked examples and limitations.">
+<meta property="og:url" content="https://dailywise-website.netlify.app/guide.html">
+<meta name="theme-color" content="#6c5ce7">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a href="index.html" aria-label="DailyWise home"><b>Daily<span>Wise</span></b><small>EVERYDAY TOOLS, MADE SIMPLE</small></a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav id="site-nav" aria-label="Main"><a href="index.html">Tools</a><a href="guide.html">How-to guide</a><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="contact.html">Contact</a></nav>
+</header>
+<main id="main" class="page">
+<p class="tag">HOW-TO GUIDE</p>
+<h1>How the DailyWise calculators work</h1>
+<p>This guide explains what each calculator does, how to use it, the formula behind the result and the situations it doesn’t cover. Knowing the method makes it easier to check a result and to spot when you need a more detailed calculation.</p>
+<nav class="toc" aria-label="On this page"><strong>On this page</strong>
+<ul><li><a href="#percentage">Percentage calculator</a></li><li><a href="#gst">GST calculator</a></li><li><a href="#emi">EMI calculator</a></li><li><a href="#age">Age calculator</a></li><li><a href="#discount">Discount calculator</a></li><li><a href="#length">Length converter</a></li><li><a href="#general">General notes on rounding and accuracy</a></li></ul></nav>
+
+<section id="percentage" aria-labelledby="h-percentage">
+<h2 id="h-percentage">Percentage calculator</h2>
+<p>Use it to answer “what is X% of Y?”, for example a tip, a commission, a tax share or a test score.</p>
+<h3>How to use it</h3>
+<ol><li>Enter the percentage in <strong>Percent</strong> (for example 20).</li><li>Enter the base number in <strong>Of</strong> (for example 150).</li><li>Press <strong>Calculate</strong>.</li></ol>
+<h3>Formula and example</h3>
+<code class="formula">Result = Of × Percent ÷ 100</code>
+<p>20% of 150 = 150 × 20 ÷ 100 = <strong>30</strong>.</p>
+<h3>Related calculations you can do by hand</h3>
+<ul><li><strong>What percent is A of B?</strong> Divide A by B and multiply by 100. For example, 45 out of 180 is 45 ÷ 180 × 100 = 25%.</li><li><strong>Percentage change</strong> from an old value to a new one: (new − old) ÷ old × 100. Going from 80 to 100 is (100 − 80) ÷ 80 × 100 = a 25% increase.</li></ul>
+<h3>Limitations</h3>
+<p>The tool only calculates a percentage <em>of</em> a number. A percentage increase followed by the same percentage decrease doesn’t bring you back to the start: +10% then −10% on 100 gives 99, not 100.</p>
+</section>
+
+<section id="gst" aria-labelledby="h-gst">
+<h2 id="h-gst">GST calculator</h2>
+<p>Use it to estimate the Goods and Services Tax on a price that does <em>not</em> yet include GST, and to see the total you would pay.</p>
+<h3>How to use it</h3>
+<ol><li>Enter the pre-tax amount in rupees.</li><li>Choose a rate from the <strong>Rate %</strong> list.</li><li>Press <strong>Calculate</strong> to see the GST amount and the total.</li></ol>
+<h3>Formula and example</h3>
+<code class="formula">GST = Amount × Rate ÷ 100 · Total = Amount + GST</code>
+<p>For ₹1,000 at 18%: GST = 1,000 × 18 ÷ 100 = ₹180, so the total is <strong>₹1,180</strong>.</p>
+<h3>Working backwards from a GST-inclusive price</h3>
+<p>The tool adds GST to a base amount. If you have a price that already <em>includes</em> GST, you can find the base by hand: Base = Inclusive price × 100 ÷ (100 + Rate). For example, ₹1,180 including 18% GST gives a base of 1,180 × 100 ÷ 118 = ₹1,000, and the GST portion is ₹180.</p>
+<h3>Assumptions and limitations</h3>
+<ul>
+<li><strong>You choose the rate.</strong> The calculator doesn’t know which rate applies to a product or service. GST rates and slabs are set and revised by the government, so the options in the list may not include the current rate for your item. Always confirm the rate from an official source or a tax professional.</li>
+<li>The result is the total tax. It doesn’t split GST into central, state or integrated components, and it doesn’t include cess or other levies.</li>
+<li>It doesn’t handle input tax credit, reverse charge, composition schemes, exemptions or invoice rules. It’s a quick estimate, not a substitute for accounting or filing software.</li>
+</ul>
+</section>
+
+<section id="emi" aria-labelledby="h-emi">
+<h2 id="h-emi">EMI calculator</h2>
+<p>An EMI (equated monthly instalment) is the fixed amount paid every month to repay a loan with interest. Use this tool to compare loan amounts, interest rates and tenures before you talk to a lender.</p>
+<h3>How to use it</h3>
+<ol><li>Enter the loan amount (principal) in rupees.</li><li>Enter the <strong>annual</strong> interest rate as a percentage, for example 9 for 9% per year.</li><li>Enter the tenure in <strong>months</strong> (5 years = 60 months).</li><li>Press <strong>Calculate</strong> to see the monthly EMI and the total amount repaid.</li></ol>
+<h3>Formula</h3>
+<code class="formula">EMI = P × r × (1 + r)<sup>n</sup> ÷ ((1 + r)<sup>n</sup> − 1)</code>
+<p>Here P is the principal, r is the monthly interest rate (annual rate ÷ 12 ÷ 100) and n is the number of monthly payments. If the interest rate is 0, the EMI is simply P ÷ n.</p>
+<h3>Worked example</h3>
+<p>For a ₹5,00,000 loan at 9% a year for 60 months, r = 9 ÷ 12 ÷ 100 = 0.0075. The formula gives an EMI of about <strong>₹10,379.18</strong>. Over 60 months you would repay about ₹6,22,750.66, of which about ₹1,22,750.66 is interest.</p>
+<p>A useful way to read the result is to subtract the loan amount from the total. That difference is the total interest cost, and you can compare it across tenures. A longer tenure lowers the EMI but usually increases the total interest you pay.</p>
+<h3>Assumptions and limitations</h3>
+<ul>
+<li>It assumes a fixed interest rate for the whole tenure, monthly payments and a standard reducing-balance loan.</li>
+<li>It doesn’t include processing fees, insurance, taxes on fees, late-payment charges, prepayment or foreclosure charges, or any moratorium period.</li>
+<li>For floating-rate loans, the rate and therefore the EMI or tenure can change over time.</li>
+<li>Lenders may round each instalment or calculate interest slightly differently, so the final figures in your loan agreement are the ones that count.</li>
+</ul>
+</section>
+
+<section id="age" aria-labelledby="h-age">
+<h2 id="h-age">Age calculator</h2>
+<p>Use it to find an exact age, or the time since any past date, in years, months and days.</p>
+<h3>How to use it</h3>
+<ol><li>Pick the date of birth (or another start date) with the date field.</li><li>Press <strong>Calculate age</strong>.</li></ol>
+<h3>How it counts</h3>
+<p>The tool counts complete years first, then complete months, then the remaining days up to <strong>today’s date on your device</strong>. When the day of the month hasn’t been reached yet, it borrows the number of days in the previous calendar month. For example, if you were born on 20 March and today is 10 June, you have 2 complete months and 21 days in addition to your whole years.</p>
+<h3>Limitations</h3>
+<ul>
+<li>“Today” comes from your device’s clock and time zone. If your device date is wrong, the result will be too.</li>
+<li>Different methods of counting months can disagree by a day around month ends and for 29 February birthdays. For official purposes, such as eligibility cut-offs, follow the rule used by the organisation concerned.</li>
+<li>Future dates aren’t accepted, because the tool measures time already passed.</li>
+</ul>
+</section>
+
+<section id="discount" aria-labelledby="h-discount">
+<h2 id="h-discount">Discount calculator</h2>
+<p>Use it to see how much you save in a sale and what you will actually pay.</p>
+<h3>How to use it</h3>
+<ol><li>Enter the original price.</li><li>Enter the discount percentage (0–100).</li><li>Press <strong>Calculate</strong> to see the saving and the final price.</li></ol>
+<h3>Formula and example</h3>
+<code class="formula">Saving = Price × Discount ÷ 100 · Final price = Price − Saving</code>
+<p>A ₹2,000 item with 15% off saves ₹300, so the final price is <strong>₹1,700</strong>.</p>
+<h3>Stacked discounts</h3>
+<p>Two discounts applied one after the other don’t add up. “20% off, then an extra 10% off” is not 30% off. The second discount applies to the already-reduced price: 100 → 80 → 72, which is 28% off in total. To check this with the tool, calculate the first discount, then enter the final price as the new original price and apply the second discount.</p>
+<h3>Limitations</h3>
+<p>The tool doesn’t add tax, delivery charges or cashback, which can change what you finally pay. Check whether a displayed price already includes tax.</p>
+</section>
+
+<section id="length" aria-labelledby="h-length">
+<h2 id="h-length">Length converter</h2>
+<p>Use it to convert between metric units (meter, kilometer, centimeter) and imperial units (foot, inch).</p>
+<h3>How to use it</h3>
+<ol><li>Enter a value.</li><li>Choose the unit you have in <strong>From</strong> and the unit you want in <strong>To</strong>.</li><li>Press <strong>Convert</strong>.</li></ol>
+<h3>Conversion factors used</h3>
+<p>Every value is first converted to meters, then to the target unit. The factors are the internationally defined ones, so they are exact.</p>
+<table><caption class="sr-only">Length units and their value in meters</caption>
+<thead><tr><th scope="col">Unit</th><th scope="col">Equals</th></tr></thead>
+<tbody><tr><td>1 kilometer</td><td>1,000 meters</td></tr><tr><td>1 centimeter</td><td>0.01 meter</td></tr><tr><td>1 foot</td><td>0.3048 meter (12 inches)</td></tr><tr><td>1 inch</td><td>0.0254 meter (2.54 cm)</td></tr></tbody></table>
+<p>Example: 5 feet = 5 × 0.3048 = <strong>1.524 meters</strong>. A height of 5 feet 8 inches is 68 inches in total, which is 68 × 2.54 = 172.72 cm.</p>
+<h3>Limitations</h3>
+<p>The converter takes a single value in a single unit, so convert mixed values like feet-and-inches to one unit first, as in the example above. Results show up to 6 decimal places.</p>
+</section>
+
+<section id="general" aria-labelledby="h-general">
+<h2 id="h-general">General notes on rounding and accuracy</h2>
+<ul>
+<li>Results are calculated at full precision and then displayed with up to 2 decimal places (6 for length), using Indian digit grouping such as 1,00,000.</li>
+<li>Empty fields are treated as zero, so fill in every field before calculating.</li>
+<li>The tools give estimates for general information. They aren’t financial, tax or legal advice. For important decisions, confirm figures with your bank, a tax professional or the relevant official source.</li>
+</ul>
+<p>Found an error or want another tool explained? <a href="contact.html">Contact DailyWise</a>. You can also go <a href="index.html#tools">back to the calculators</a>.</p>
+</section>
+</main>
+<footer>© <span class="year">2026</span> DailyWise · <a href="index.html">Tools</a> · <a href="guide.html">How-to guide</a> · <a href="about.html">About</a> · <a href="privacy.html">Privacy</a> · <a href="contact.html">Contact</a></footer>
+<script src="nav.js"></script>
+</body>
+</html>
